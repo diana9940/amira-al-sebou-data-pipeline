@@ -1,0 +1,13 @@
+exported_tables/
+*.csv
+*.sql
+*.duckdb
+*.pdf
+Database.txt
+README_amira_training_custom_ar.txt
+data/
+__pycache__/
+.env
+outputs/
+task_files/
+tempCodeRunnerFile.py
